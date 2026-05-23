@@ -8,7 +8,8 @@ abstract: >-
   We use mutli-epoch spectroscopy of ~1000 SDSS quasars to measure temperature fluctuations within the accretion disk, finding evidence for slow-moving waves generated within the disk.
 # cover:          /assets/images/covers/cover1.jpg
 authors:
-- Zachary Stone & Yue Shen
+- Zachary Stone
+- Yue Shen
 links:
   ADS: https://ui.adsabs.harvard.edu/abs/2023MNRAS.524.4521S/abstract
   Code: https://github.com/Zstone19/TempMap
