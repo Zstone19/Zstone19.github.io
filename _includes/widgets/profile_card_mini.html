@@ -54,6 +54,12 @@
                             <i class="fab fa-google-scholar"></i>
                         </a>
                         {% endif %}
+
+                        {% if site.data.profile.ads %}
+                        <a class="px-1 no-break" target="_blank" href="https://ui.adsabs.harvard.edu/user/libraries/{{ site.data.profile.ads }}">
+                            <img src="https://ui.adsabs.harvard.edu/help/img/bbb_assets/ads_partial_logo_dark_background.svg">
+                        </a>
+                        {% endif %}
                         
                         {% if site.data.profile.github %}
                         <a class="px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
