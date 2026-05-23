@@ -11,6 +11,6 @@ authors:
 - Zachary Stone
 - Yue Shen
 - et al.
-# links:
-#   Paper: https://www.cell.com
+links:
+  ADS: https://ui.adsabs.harvard.edu/abs/2022MNRAS.514..164S/abstract
 ---
