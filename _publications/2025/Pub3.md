@@ -7,7 +7,7 @@ pub_post:       "accepted"
 pub_date:       "(2025)"
 abstract: >-
   We investigate the photometric and spectroscopic variability of three local Little Red Dot analogs over the course of decades.
-# cover:          /assets/images/badges/NEXUS_logo.png
+cover:          /assets/images/badges/LRD_logo.png
 authors:
 - Colin Burke
 - Zachary Stone
