@@ -1,6 +1,6 @@
 ---
 title:          "The Sloan Digital Sky Survey Reverberation Mapping Project: Key Results"
-date:           2024-01-01 00:01:00 +0800
+date:           2024-06-01 00:01:00 +0800
 selected:       false
 pub:            "ApJS, 272, 26"
 # pub_pre:        "Submitted to "

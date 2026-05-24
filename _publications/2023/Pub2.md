@@ -1,6 +1,6 @@
 ---
 title:          "Temperature Fluctuations in Quasar Accretion Discs from Spectroscopic Monitoring Data"
-# date:           2023-01-05 00:01:00 +0800
+date:           2023-08-01 00:01:00 +0800
 selected:       true
 pub:            "MNRAS, 524, 4521"
 pub_date:       "2023"
