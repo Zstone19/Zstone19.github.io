@@ -3,7 +3,7 @@ title:          "Optical Variability of Quasars with 20-Yr Photometric Light Cur
 date:           2022-10-01 00:01:00 +0800
 selected:       true
 pub:            "MNRAS, 514, 164"
-pub_date:       "2022"
+pub_date:       "(2022)"
 abstract: >-
   We measure the optical photometric variability of nearly 200 quasars in the Stripe-82 legacy field with 20 year long light curves across multiple surveys.
 cover:          /assets/images/badges/DES_logo.png

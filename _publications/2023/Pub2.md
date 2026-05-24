@@ -3,7 +3,7 @@ title:          "Temperature Fluctuations in Quasar Accretion Discs from Spectro
 date:           2023-08-01 00:01:00 +0800
 selected:       true
 pub:            "MNRAS, 524, 4521"
-pub_date:       "2023"
+pub_date:       "(2023)"
 abstract: >-
   We use mutli-epoch spectroscopy of ~1000 SDSS quasars to measure temperature fluctuations within the accretion disk, finding evidence for slow-moving waves generated within the disk.
 # cover:          /assets/images/covers/cover1.jpg

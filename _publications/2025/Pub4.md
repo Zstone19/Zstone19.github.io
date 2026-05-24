@@ -6,7 +6,7 @@ pub:            "Zenodo, 10.5281/zenodo.17459592"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
-pub_date:       "2025"
+pub_date:       "(2025)"
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
   Software for estimating temperature fluctuation maps in AGN accretion disks.
