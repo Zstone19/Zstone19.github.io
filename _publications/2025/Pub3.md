@@ -1,16 +1,17 @@
 ---
-title:          "The SDSS-V Black Hole Mapper Reverberation Mapping Project: Multi-Line Dynamical Modeling of a Highly Variable Active Galactic Nucleus with Decade-long Light Curves"
-date:           2025-06-01 00:01:00 +0800
-selected:       true
-pub:            "ApJ, 991, 218"
+title:          "Too Quiet for Comfort: Local Little Red Dots Lack Variability over Decades"
+date:           2025-10-01 00:01:00 +0800
+selected:       false
+pub:            "ApJ"
+pub-post:       "accepted"
 pub_date:       "2025"
 abstract: >-
-  We model the geometric and kinematics of gas within the broad-line region of a particularly variable quasar with simultaneous photometry and spectroscopy from the SDSS Black Hole Mapper.
-cover:          /assets/images/badges/SDSS_logo.png
+  We investigate the photometric and spectroscopic variability of three local Little Red Dot analogs over the course of decades.
+# cover:          /assets/images/badges/NEXUS_logo.png
 authors:
+- Colin Burke
 - Zachary Stone
-- Yue Shen
 - et al.
 links:
-  ADS: https://ui.adsabs.harvard.edu/abs/2025ApJ...991..218S/abstract
+  ADS: https://ui.adsabs.harvard.edu/abs/2025arXiv251116082B/abstract
 ---
