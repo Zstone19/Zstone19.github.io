@@ -6,7 +6,7 @@ pub:            "submitted"
 pub_date:       "2025"
 abstract: >-
   We perform difference image photometry between thw first two NIRCam epochs of the NEXUS JWST survey on high-redshift nuclear transients.
-cover:          /assets/images/badges/NEXUS_logo.png
+cover:          /assets/images/badges/JWST_logo.png
 authors:
 - Zachary Stone
 - Yue Shen

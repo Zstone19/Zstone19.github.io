@@ -3,7 +3,7 @@ title:          "Too Quiet for Comfort: Local Little Red Dots Lack Variability o
 date:           2025-10-01 00:01:00 +0800
 selected:       false
 pub:            "ApJ"
-pub-post:       "accepted"
+pub_post:       "accepted"
 pub_date:       "2025"
 abstract: >-
   We investigate the photometric and spectroscopic variability of three local Little Red Dot analogs over the course of decades.
