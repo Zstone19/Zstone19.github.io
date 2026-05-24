@@ -1,5 +1,5 @@
 ---
-title:          "TempMap"
+title:          "TempMap: A package following Stone & Shen (2023) for AGN accretion disk temperature fluctuation maps"
 date:           2025-05-01 00:01:00 +0800
 selected:       false
 pub:            "Zenodo, 10.5281/zenodo.17459592"
