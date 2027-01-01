@@ -1,6 +1,6 @@
 ---
-title:          "NEXUS: Spectral Variability in Little Red Dots and Blue Active Galactic Nuclei at $2 \lesssim z \lesssim 6$"
-date:           2026-08-01 00:01:00 +0800
+title:          "NEXUS: Spectral Variability in Little Red Dots and Blue Active Galactic Nuclei at 2 ≲ z ≲ 6"
+date:           2026-12-01 00:01:00 +0800
 selected:       true
 pub:            "ApJ"
 pub_post:       "accepted"
