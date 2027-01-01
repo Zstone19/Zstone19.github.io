@@ -9,7 +9,7 @@ positions:
 
 
 email: "stone28@illinois.edu"
-cv_link: /assets/Software_CV.pdf
+cv_link: /assets/CurrentCV.pdf
 # gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
 ads: qwF0kCKIS2m911OXA1Tt6A
 github: Zstone19
@@ -20,9 +20,6 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     Hi! I'm a Ph.D. candidate in astronomy at the University of Illinois. My work focuses on supermassive black holes in active galaxies known as active galactic nuclei, especially their variability over time, using large ground-based and space-based observatories across the globe. 
-  </p>
-  <p>
-    When I'm not coding into the earky hours of the morning, I'm usually enjoying a cup of joe with a (carefully curated) vinyl record playing. I'm a fan of pickleball and watching the NY Mets (at least when they're doing well). Always happy to road trip for a good concert!
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -52,9 +49,13 @@ education:
 #   date: Sep. 2019 - Jul. 2021
 
 awards:
-- name: Award Name 2
+- name: Lew Snyder Travel Award
+  date: 2025
+- name: UIUC Graduate College Conference Presentation Award
+  date: 2025
+- name: SDSS-V Early Career Travel Grant
   date: 2024
-- name: NOIRLab Travel Award
+- name: NOIRLab Travel Grant
   date: 2023
 - name: Center for AstroPhysical Surveys Graduate Fellowship
   date: 2022
