@@ -1,16 +1,18 @@
 ---
-title:          "NEXUS: A Search for Nuclear Variability with the First Two JWST NIRCam Epochs"
-date:           2025-08-01 00:01:00 +0800
-selected:       true
-pub:            "submitted"
+title:          "TempMap: A package following Stone & Shen (2023) for AGN accretion disk temperature fluctuation maps"
+date:           2025-05-01 00:01:00 +0800
+selected:       false
+pub:            "Zenodo, 10.5281/zenodo.17459592"
+# pub_pre:        "Submitted to "
+# pub_post:       'Under review.'
+# pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 pub_date:       "(2025)"
+# semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
-  We perform difference image photometry between thw first two NIRCam epochs of the NEXUS JWST survey on high-redshift nuclear transients.
-cover:          /assets/images/badges/JWST_logo.png
+  Software for estimating temperature fluctuation maps in AGN accretion disks.
+cover:          /assets/images/badges/github_logo.png
 authors:
-- Zachary Stone
-- Yue Shen
-- et al.
+  - Zachary Stone
 links:
-  ADS: https://ui.adsabs.harvard.edu/abs/2025arXiv250919585S/abstract
+  Code: https://github.com/Zstone19/TempMap
 ---

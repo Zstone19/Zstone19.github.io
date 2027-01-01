@@ -1,17 +1,17 @@
 ---
-title:          "Too Quiet for Comfort: Local Little Red Dots Lack Variability over Decades"
-date:           2025-10-01 00:01:00 +0800
-selected:       false
+title:          "NEXUS: Spectral Variability in Little Red Dots and Blue Active Galactic Nuclei at $2 \lesssim z \lesssim 6$"
+date:           2026-08-01 00:01:00 +0800
+selected:       true
 pub:            "ApJ"
 pub_post:       "accepted"
-pub_date:       "(2025)"
+# pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
+pub_date:       "(2026)"
+# semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
-  We investigate the photometric and spectroscopic variability of three local Little Red Dot analogs over the course of decades.
-cover:          /assets/images/badges/LRD_logo.png
+  We use the first six epochs of NEXUS JWST spectroscopy to investigate the emission-line variability in a sample of little red dots and AGNs over rest-frame $\sim$months.
+cover:          /assets/images/badges/NEXUS_logo.png
 authors:
-- Colin Burke
-- Zachary Stone
-- et al.
+  - Zachary Stone
 links:
-  ADS: https://ui.adsabs.harvard.edu/abs/2025arXiv251116082B/abstract
+  Code: https://scixplorer.org/abs/2026arXiv260801647S/abstract
 ---
