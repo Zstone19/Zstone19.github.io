@@ -9,9 +9,10 @@ pub_date:       "(2026)"
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
   We use the first six epochs of NEXUS JWST spectroscopy to investigate the emission-line variability in a sample of little red dots and AGNs over rest-frame $\sim$months.
-cover:          /assets/images/badges/NEXUS_logo.png
+cover:          /assets/images/badges/JWST_logo.png
 authors:
   - Zachary Stone
+  - et al.
 links:
-  Code: https://scixplorer.org/abs/2026arXiv260801647S/abstract
+  ADS: https://scixplorer.org/abs/2026arXiv260801647S/abstract
 ---

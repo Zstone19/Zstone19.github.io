@@ -9,7 +9,6 @@ abstract: >-
 cover:          /assets/images/badges/DES_logo.png
 authors:
 - Zachary Stone
-- Yue Shen
 - et al.
 links:
   ADS: https://ui.adsabs.harvard.edu/abs/2022MNRAS.514..164S/abstract

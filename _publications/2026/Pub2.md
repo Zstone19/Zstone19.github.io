@@ -9,7 +9,6 @@ abstract: >-
 cover:          /assets/images/badges/JWST_logo.png
 authors:
 - Zachary Stone
-- Yue Shen
 - et al.
 links:
   ADS: https://scixplorer.org/abs/2026ApJ..1006..106S/abstract

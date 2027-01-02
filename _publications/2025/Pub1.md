@@ -9,7 +9,6 @@ abstract: >-
 cover:          /assets/images/badges/SDSS_logo.png
 authors:
 - Zachary Stone
-- Yue Shen
 - et al.
 links:
   ADS: https://ui.adsabs.harvard.edu/abs/2025ApJ...991..218S/abstract
