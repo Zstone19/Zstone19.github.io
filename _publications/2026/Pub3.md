@@ -3,7 +3,7 @@ title:          "NEXUS: Spectral Variability in Little Red Dots and Blue Active 
 date:           2026-12-01 00:01:00 +0800
 selected:       true
 pub:            "ApJ"
-pub_post:       "accepted"
+pub_post:       ", accepted"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 pub_date:       "(2026)"
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
